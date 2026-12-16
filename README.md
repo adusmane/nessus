@@ -1,8 +1,6 @@
-# Nessus – Vulnerability Assessment & Security Scanning
+# Nessus Vulnerability Assessment Labs
 
-This project is part of the **Cybersecurity Academy Luxembourg** training program and focuses on learning and applying vulnerability assessment techniques using **Tenable Nessus**.
-
-The project consists of four practical tasks designed to develop an understanding of vulnerability scanning, security assessment, scan configuration, vulnerability identification, and the interpretation of scan results.
+This repository contains four Nessus lab reports completed for the Cybersecurity Academy Luxembourg curriculum. The reports document authorized vulnerability scans performed in virtual lab environments using Nessus Essentials, Kali Linux, DVWA and Metasploitable 2.
 
 ## Author
 
@@ -10,98 +8,64 @@ The project consists of four practical tasks designed to develop an understandin
 
 - LinkedIn: [Ciprian Alexandru](https://www.linkedin.com/in/ciprian-alexandru-dusmanescu-51495730/)
 - Program: Cybersecurity Academy Luxembourg
-- Main Repository: `dlh-cyber_security`
-- Project: Nessus – Vulnerability Assessment
+- Main repository: `dlh-cyber_security`
 
-## Project Overview
+## Lab Reports
 
-Nessus is a vulnerability assessment solution developed by Tenable. It helps security professionals identify vulnerabilities, misconfigurations, outdated software, and potential security weaknesses across systems and network environments.
+| Report | Lab environment | Work performed |
+|---|---|---|
+| [`task0.pdf`](task0.pdf) | DVWA on Ubuntu Server, scanned from Kali Linux | Web application scan with the Nessus Web Application Tests template, followed by result analysis and remediation recommendations. |
+| [`task1.pdf`](task1.pdf) | Metasploitable 2 at `192.168.56.101` | Credentialed SSH local audit, including Nessus credential configuration, sudo privilege setup and comparison with an unauthenticated scan. |
+| [`task2.pdf`](task2.pdf) | Metasploitable 2 at `192.168.56.101` | Side-by-side comparison of Basic Network Scan and Web Application Tests, including duration, finding counts and severity differences. |
+| [`task3.pdf`](task3.pdf) | Metasploitable 2 at `192.168.56.101` | Vulnerability remediation planning, risk prioritization, post-remediation re-scan and management reporting. |
 
-The purpose of this project is to gain practical experience with vulnerability scanning and understand how security assessment tools support the identification and prioritization of potential risks.
+## Lab Details
 
-## Project Structure
+- **Scanner:** Tenable Nessus Essentials
+- **Scanner host:** Kali Linux
+- **Web target:** DVWA on Ubuntu Server
+- **Network target:** Metasploitable 2 (`192.168.56.101`)
+- **Severity standard:** CVSS, including CVSS v3.0 for the template comparison
+- **Core practices:** scan configuration, credentialed auditing, finding verification, prioritization and remediation
 
-The project is divided into four practical tasks:
+## Report Topics
+
+### Web Application Assessment
+
+`task0.pdf` covers a Nessus Web Application Tests scan of DVWA. It documents target preparation, the Low security level, scan setup, identified findings, screenshots and remediation-oriented analysis.
+
+### Credentialed Local Audit
+
+`task1.pdf` documents SSH credential setup for the `msfadmin` account and the local checks performed by a credentialed Nessus scan. The report distinguishes local visibility from the limitations of a network-only scan.
+
+### Scan Template Comparison
+
+`task2.pdf` compares the Basic Network Scan and Web Application Tests templates against the same Metasploitable 2 host. The comparison includes scan duration, total findings and severity distribution.
+
+### Remediation and Re-scan
+
+`task3.pdf` applies a vulnerability-management lifecycle: discover, prioritize, remediate, verify and report. It includes planned fixes for Samba, VNC, rlogin and legacy SSL protocol findings, followed by re-scan and risk reporting.
+
+## Repository Structure
 
 ```text
 nessus/
-│
-├── task_0/
-│   └── ...
-│
-├── task_1/
-│   └── ...
-│
-├── task_2/
-│   └── ...
-│
-├── task_3/
-│   └── ...
-│
+├── task0.pdf
+├── task1.pdf
+├── task2.pdf
+├── task3.pdf
 └── README.md
 ```
 
-*The directory and task names should reflect the actual assignment structure.*
-
-## Tasks Overview
-
-| Task | Focus |
-|---|---|
-| Task 0 | Nessus fundamentals and initial setup |
-| Task 1 | Vulnerability scanning and configuration |
-| Task 2 | Vulnerability identification and analysis |
-| Task 3 | Scan results, risk assessment, and reporting |
-
-*These are general learning areas, not verified descriptions of the four official assignment requirements.*
-
-## Technologies & Tools
-
-| Tool / Technology | Purpose |
-|---|---|
-| Tenable Nessus | Vulnerability scanning and assessment |
-| Kali Linux | Security testing environment |
-| Linux | System administration and security fundamentals |
-| TCP/IP | Network communication fundamentals |
-| CVSS | Vulnerability severity assessment |
-| Web Interface | Scan configuration and result analysis |
-
 ## Learning Objectives
 
-Through this project, the main objectives are to:
-
-1. Understand the fundamentals of vulnerability assessment.
-2. Learn how to configure and execute vulnerability scans.
-3. Identify vulnerabilities and potential security weaknesses.
-4. Understand vulnerability severity and CVSS scoring.
-5. Interpret scan results and distinguish different risk levels.
-6. Develop practical skills in security assessment and reporting.
-
-## Key Concepts
-
-- Vulnerability assessment
-- Network and host discovery
-- Security misconfigurations
-- Vulnerability identification
-- CVSS severity ratings
-- Risk prioritization
-- Security scanning and reporting
-- Remediation awareness
+1. Configure Nessus vulnerability scans for web and network targets.
+2. Use credentials to improve local system visibility.
+3. Compare scan templates and interpret different finding sets.
+4. Apply CVSS severity and operational risk to remediation decisions.
+5. Produce evidence-based vulnerability assessment reports.
+6. Verify remediation by performing a follow-up scan.
 
 ## Disclaimer
 
-This project is developed exclusively for educational purposes as part of Cybersecurity Academy Luxembourg.
-
-All vulnerability scans and security assessments must be performed only against authorized systems and controlled laboratory environments.
-
-## Acknowledgements
-
-Special thanks to **Cybersecurity Academy Luxembourg** for providing the practical learning environment and opportunity to develop hands-on cybersecurity skills.
-
----
-
-**Author:** Ciprian Alexandru  
-**Program:** Cybersecurity Academy Luxembourg  
-**Project:** Nessus – Vulnerability Assessment & Security Scanning  
-**LinkedIn:** [Ciprian Alexandru](https://www.linkedin.com/in/ciprian-alexandru-dusmanescu-51495730/)
-
-*Continuous learning. Practical skills. Stronger security.*
+The reports describe authorized training exercises performed in isolated laboratory networks. Reproduce these procedures only against systems you own or are explicitly authorized to assess.
